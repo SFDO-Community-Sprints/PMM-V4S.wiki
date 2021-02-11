@@ -3,16 +3,16 @@ We started looking at the pros and cons of each of the possible solutions - PMM,
 
 
 ## Participants
-Deanne Walters
-Sandra Prieto
-Meg Gray
-Abby Morrow
-Trish Perkins
-Sheila Powell
-Jonathan
-Justin
-Deepa Bedi
-Nandini K
-Brad Porterfield
-
-
+Shawn Bass         
+Deepa Bedi         
+Jonathan Foerster  
+Meg Gray           
+Josh Jensen        
+Nandini	Karamala   
+Maria Lawler       
+Abby Morrow        
+Trish Perkins    
+Justin Gilmore    
+Sheila	Powell     
+Sandra	Prieto     
+Deanne	Walters     
