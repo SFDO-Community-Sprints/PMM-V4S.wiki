@@ -45,22 +45,22 @@ Consider using PMM If:
 * Simple Volunteer Tracking
 * Supporter Group Tracking
 
-Benefits/ Considerations:
-Lightning Ready
-On the Salesforce Roadmap (We can reword)
+**Benefits/ Considerations:**
+* Lightning Ready
+* On the Salesforce Roadmap (We can reword)
 
-Additional Setup Needed For:
-Online Volunteer Signups
-Email/Outreach
-Use Campaign/Members/ Mass Email Tool
-Use DLRS for rollup of volunteer hours
+**Additional Setup Needed For:**
+* Online Volunteer Signups
+* Email/Outreach
+    * Use Campaign/Members/ Mass Email Tool
+* Use DLRS for rollup of volunteer hours
 
-Consider using V4S if:
-Mass Volunteer Engagement/ Signups Shift Management
+**Consider using V4S if:**
+* Mass Volunteer Engagement/ Signups Shift Management
 
-Benefits/ Considerations:
-Supported by Salesforce
-No innovation
+**Benefits/ Considerations:**
+* Supported by Salesforce
+* No innovation
 
 
 ## PMM Only Solution:
