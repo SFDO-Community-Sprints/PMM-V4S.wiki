@@ -64,6 +64,42 @@ Consider using PMM If:
 
 
 ## PMM Only Solution:
+* Number of volunteers. Mass Engagement may not use PMM	
+* Volunteers doing programmatic work
+* Connect Volunteer to a specific service delivery
+* Lightning Ready 
+   * Bulk Service is not Mobile Friendly, but single selection is mobile friendly.
+		
+**Current Overlap/Where do Volunteers Fit into PMM without Customization or V4S:**
+* In PMM, there’s a contact lookup called “Service Provider” on Service Delivery Object 
+* In PMM on the Program Engagement there’s a role picklist that includes “volunteer”
+
+**How to configure/use: **
+* Contacts: Each volunteer should be a Contact
+* Program Engagements: Create a Program Engagement for each volunteer
+  * Role = Volunteer
+* Service Delivery: When a volunteer delivers a specific service, they should be listed as the Service Provider on the Service Delivery
+
+**PMM Supporter Module Use Case 1:** Brain/Spine Org: P2P Support Group , Weekly Group, Moderators Meet / FB Sharing
+* **Programs:** Neuro Groups, Helpline, Information to Charities and Individuals
+* **Services:** Peer to Peer Support Groups
+  * Each group led by a volunteer
+  * Service Schedule:
+    *  Monday Group led by Volunteer A (Primary Service Provider field)
+      **  * Service Session: **
+Monday Group on Sept 21
+Monday Group on Sept 28
+Tuesday Group led by Volunteer B
+Program Engagements: 
+Volunteers Signed Up/ Leads
+Group participants
+Program Cohorts:
+2 Groups/ Regional/ National
+Service Deliveries.
+Volunteer A and B will enter information: Participation/ What happened/ by Service Participant or another unit or measure or anonymous 10 people.
+Example: Participant X attended Monday Group on Sept 21 for 1 hour. 
+Service Provider = Volunteer A
+
 
 
 ## How to migrate data from V4S to PMM?
