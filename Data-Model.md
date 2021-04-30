@@ -8,5 +8,5 @@
 
 # PMM with Supporter Groups Winter 2020 ( Safe Harbor)
 
-![PMM Data Model](https://github.com/jcpsim/Images/blob/main/PMM.JPG)
-[Program Modules](https://powerofus.force.com/s/article/PMM-Entity-Relationship-Diagram)
+![Program Modules](https://github.com/jcpsim/Images/blob/main/PMM.JPG)
+[PMM Data Model](https://powerofus.force.com/s/article/PMM-Entity-Relationship-Diagram)
