@@ -18,7 +18,6 @@ Needs Customization | No | No | Yes | Yes
 Bulk update tools | Yes | Yes | | 
 Vols and Job Recurrence Schedules | Yes | No | | 
 Schedule Matching | Yes | No | | 
-Bulk update tools | Yes | Yes | | 
 Emailing Groups | | No | | 
 Link Payments | Kind of (Volunteer campaign = Primary Campaign source) | No | No | No
 
