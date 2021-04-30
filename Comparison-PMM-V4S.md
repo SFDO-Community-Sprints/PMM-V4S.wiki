@@ -106,6 +106,25 @@ Consider using PMM If:
 
 
 ## How to migrate data from V4S to PMM?
+**Existing Customers Migration:**
+  * Archiving strategy 
+  * Start from Scratch
+  * Migrate Historical Data
 
 
 ## Hybrid Model Solution:
+Goals of a hybrid model solution
+
+The data lives in both products. 
+This solution is aimed at cleanly syncing the data across the two product
+Data entry is minimized (eg don’t need to enter everything twice once in PMM, once in V4S) Define how to leverage main features (eg volunteer search)
+
+
+1 to 1 volunteer to client scenario, link Volunteer Hour to Service Delivery
+Create lookup fields for Service Delivery on Volunteer Hours and Volunteer Hours on Service Delivery
+Create lookup field for Volunteer Jobs on Services
+Create Flow for Service Delivery to look for existing Volunteer Hours to link if does not exist create new Volunteer Hours
+
+Questions/considerations:
+Would there be multiple volunteer jobs for each service?
+
