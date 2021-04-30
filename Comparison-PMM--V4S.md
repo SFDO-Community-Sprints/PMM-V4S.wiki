@@ -62,7 +62,6 @@ Benefits/ Considerations:
 Supported by Salesforce
 No innovation
 
-Grace
 
 ## PMM Only Solution:
 
