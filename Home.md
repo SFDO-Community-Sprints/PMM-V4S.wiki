@@ -1,8 +1,8 @@
-# Welcome
-# Intro
-# Background
+## Welcome
+## Intro
+## Background
 
-# Participants
+## Participants
 * Deanne Walters
 * Sandra Prieto
 * Meg Gray
