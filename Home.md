@@ -1,6 +1,6 @@
 ## Welcome
-## Intro
-## Background
+This document is to provide guidance for orgs to see what their options are using V4S, PMM, or a combination of the two depending on their data needs. We look at pros and cons of each of the possible solutions - PMM, V4S, PMM with customization, and hybrid of PMM and V4S.
+
 
 ## Participants
 * Deanne Walters
