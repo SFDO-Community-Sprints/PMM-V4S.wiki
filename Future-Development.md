@@ -4,7 +4,8 @@ We are always looking to solve new challenges.  Below are some of the ideas or b
 
 ## Future Ideas for Sprints
 * Data Migration from V4S to PMM
-
+* What do you recommend for new customers?
+  * PMM, V4S, or Hybrid?
 
 ## Future Ideas for PMM
 * Sign up for shifts
