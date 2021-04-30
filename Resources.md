@@ -9,10 +9,12 @@ Documentation for a flow that connects Volunteer Hours and Service Deliveries.  
 ## Salesforce.org Product Documentation
 * [Volunteers for Salesforce Documentation](https://powerofus.force.com/s/article/V4S-Setup-Welcome)  
 * [Program Management Module Documentation](https://powerofus.force.com/s/article/PMM-Overview)  
+* [Program Management Module (PMM) Releases group](https://powerofus.force.com/s/group/0F91E000000bsgASAQ/program-management-module-pmm-releases) in the Power of Us Hub
+* [Volunteers for Salesforce App group](https://powerofus.force.com/s/group/0F980000000CjjxCAC/volunteers-for-salesforce-v4s-app) in the Power of Us Hub
 
 ## Salesforce.org Program Management Module Product Team
 * Jaclene Roshan
 * Meg Gray
-* [Program Management Module (PMM) Releases group](https://powerofus.force.com/s/group/0F91E000000bsgASAQ/program-management-module-pmm-releases) in the Power of Us Hub
+
 
 
