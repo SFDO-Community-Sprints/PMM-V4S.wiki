@@ -10,7 +10,8 @@ Volunteer Personal Page | Yes (Out of the box)| No | Yes (through V4S) |
 Lightning Ready | No?| Yes |  | Yes 
 SF innovation? | No | Yes | | 
 Basic Volunteer Management integration with Program | No | Yes | Yes | Yes 
-
+Medium Volunteer Management integration with Program | No | No | Yes | Yes 
+Advanced Volunteer Management integration with Program | No | No | Yes | Yes 
 
 
 
