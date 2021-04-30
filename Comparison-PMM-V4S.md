@@ -86,19 +86,22 @@ Consider using PMM If:
   * Each group led by a volunteer
   * Service Schedule:
     *  Monday Group led by Volunteer A (Primary Service Provider field)
-      **  * Service Session: **
-Monday Group on Sept 21
-Monday Group on Sept 28
-Tuesday Group led by Volunteer B
-Program Engagements: 
-Volunteers Signed Up/ Leads
-Group participants
-Program Cohorts:
-2 Groups/ Regional/ National
-Service Deliveries.
-Volunteer A and B will enter information: Participation/ What happened/ by Service Participant or another unit or measure or anonymous 10 people.
-Example: Participant X attended Monday Group on Sept 21 for 1 hour. 
-Service Provider = Volunteer A
+     * Service Session:
+     * Monday Group on Sept 21
+     * Monday Group on Sept 28
+     * Tuesday Group led by Volunteer B
+
+* **Program Engagements:** 
+ * Volunteers Signed Up/ Leads
+ * Group participants
+
+* **Program Cohorts:**
+ * 2 Groups/ Regional/ National
+
+* **Service Deliveries.**
+ * Volunteer A and B will enter information: Participation/ What happened/ by Service Participant or another unit or measure or anonymous 10 people.
+ * Example: Participant X attended Monday Group on Sept 21 for 1 hour. 
+  * Service Provider = Volunteer A
 
 
 
