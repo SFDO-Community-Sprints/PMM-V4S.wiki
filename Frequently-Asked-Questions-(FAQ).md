@@ -10,7 +10,7 @@ _**Q: Is there a Power of Us Group for this project?**_
  **A:** Yes! There are two groups:  [Volunteers for Salesforce (V4S)](https://powerofus.force.com/s/group/0F980000000CjjxCAC/volunteers-for-salesforce-v4s-app) and [Program Management Module (PMM)](https://powerofus.force.com/PUBlogin?ec=302&startURL=%2Fs%2Fgroup%2F0F91E000000bs8XSAQ%2Fprogram-management-module-pmm).  
 
 
-_**Q: How do I find out about the next sprint?**_  
+_**Q: How do I find out about upcoming V4S/PMM sprints?**_  
 **A:** For the latest and greatest news on upcoming sprints, click [here](https://powerofus.force.com/s/group/0F91E000000LmUJSA0/sprint-project-pmm-v4s).  
 
 
