@@ -40,10 +40,10 @@ Tracking Service Deliveries by Volunteers
 Consider using PMM If:
 * Managing multiple Programs and Services and tracking impact and outcome
   * Volunteers doing programmatic work
-Connect Volunteer to a specific service delivery
-One on one Mentor/ Mentee Tracking
-Simple Volunteer Tracking
-Supporter Group Tracking
+     * Connect Volunteer to a specific service delivery
+* One on one Mentor/ Mentee Tracking
+* Simple Volunteer Tracking
+* Supporter Group Tracking
 
 Benefits/ Considerations:
 Lightning Ready
