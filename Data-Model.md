@@ -1,7 +1,3 @@
-# Data Models
-
-# PMM Data Model
-
 # V4S Data Model
 ![V4S Data Model](https://github.com/SFDO-Community-Sprints/PMM-V4S/blob/254e4fb1a22f3d0f7cd77d1ff764b8bd0ba72b66/V4S%20data%20model.png)
 
