@@ -1,9 +1,9 @@
 ## Use Case Ideas:
 **Possible volunteer/client relationships:**
-1 to 1
-1 Volunteer to many clients
-1 client to many volunteers - data model draft
-Many volunteers to many clients
+* 1 to 1
+* 1 Volunteer to many clients
+* 1 client to many volunteers - data model draft
+* Many volunteers to many clients
 
 **Other things to consider:**
 Tracking volunteers not working with clients
