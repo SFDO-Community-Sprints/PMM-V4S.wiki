@@ -1,13 +1,13 @@
 ## Welcome
-This document is to provide guidance for orgs to see what their options are using [Volunteers for Salesforce (V4S)](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N30000003JBggEAG), [Program Management Module (PMM)](https://powerofus.force.com/s/article/PMM-Documentation), or a combination of the two depending on their data needs.  We look at pros and cons of each of the possible solutions - PMM, V4S, PMM with customization, and hybrid of PMM and V4S.
+This document is to provide guidance for orgs looking to see what their options are when using [Volunteers for Salesforce (V4S)](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N30000003JBggEAG), [Program Management Module (PMM)](https://powerofus.force.com/s/article/PMM-Documentation), or a combination of the two depending on their data needs.  We looked at pros and cons of each of the possible solutions - PMM, V4S, PMM with customization, and hybrid of PMM and V4S.
 
-The Community Sprint project group was originally formed to draft a recipe doc to connect Program Management Module (PMM) and Volunteers for Salesforce (V4S) open source products!
+The Community Sprint project group was originally formed to draft a recipe doc to connect Program Management Module (PMM) and Volunteers for Salesforce (V4S) open-source products!
 
 ### Project Theme
-The goal of this project is to create documentation defining use cases that apply to PMM vs. V4S and hybrid option. Documentation includes chart and screenshots of Flow Builder process connecting PMM & V4S.
+The goal of this project is to create documentation defining use cases that apply to PMM vs. V4S and hybrid option. Documentation includes charts and screenshots of a Flow Builder process connecting PMM & V4S.
 
 ### Project Vision 
-Currently organizations using PMM & V4S have data data living in both products. This solution is aimed at cleanly syncing the data across the two products and keeping data entry minimized (eg don’t need to enter everything twice once in PMM, once in V4S).
+Currently, organizations using PMM & V4S have data living in both products. This solution is aimed at cleanly syncing the data across the two products and keeping data entry minimized (eg don’t need to enter everything twice once in PMM, once in V4S).
 
 ### Project Vertical
 This project is intended for admins in nonprofit organizations currently using or looking for ways to connect PMM & V4S.
