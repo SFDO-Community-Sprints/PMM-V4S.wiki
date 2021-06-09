@@ -1,7 +1,7 @@
 Read here for some commonly asked FAQs, or even to ask a random question or two! 
 
 _**Q:  Can platform licenses activate flows that access Campaigns?**_  
-**A:**  _Need an answer!_
+**A:**  
 
 _**Q:  Where is the GitHub?**_  
 **A:**  GitHub can be found [here](https://github.com/SFDO-Community-Sprints/PMM-V4S).  
