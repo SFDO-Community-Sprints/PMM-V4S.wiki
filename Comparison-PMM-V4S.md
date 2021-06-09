@@ -49,7 +49,8 @@
   * Role = Volunteer
 * Service Delivery: When a volunteer delivers a specific service, they should be listed as the Service Provider on the Service Delivery
 
-**PMM Supporter Module Use Case 1:** Brain/Spine Org: P2P Support Group , Weekly Group, Moderators Meet / FB Sharing
+**PMM Supporter Module Use Case 1:** 
+Brain/Spine Org: P2P Support Group , Weekly Group, Moderators Meet / FB Sharing
 * **Programs:** Neuro Groups, Helpline, Information to Charities and Individuals
 * **Services:** Peer to Peer Support Groups
   * Each group led by a volunteer
@@ -61,15 +62,15 @@
      * Tuesday Group led by Volunteer B
 
 * **Program Engagements:** 
- * Volunteers Signed Up/ Leads
- * Group participants
+  * Volunteers Signed Up/ Leads
+  * Group participants
 
 * **Program Cohorts:**
- * 2 Groups/ Regional/ National
+  * 2 Groups/ Regional/ National
 
-* **Service Deliveries.**
- * Volunteer A and B will enter information: Participation/ What happened/ by Service Participant or another unit or measure or anonymous 10 people.
- * Example: Participant X attended Monday Group on Sept 21 for 1 hour. 
+* **Service Deliveries:**
+  * Volunteer A and B will enter information: Participation/ What happened/ by Service Participant or another unit or measure or anonymous 10 people.
+  * Example: Participant X attended Monday Group on Sept 21 for 1 hour. 
   * Service Provider = Volunteer A
 
 
@@ -82,19 +83,15 @@
 
 
 ## Hybrid Model Solution:
-Goals of a hybrid model solution
+The goal of a hybrid model solution is to allow data to live in both products. This solution is aimed at cleanly syncing the data across the two products. Data entry can be minimized (e.g. don't need to enter everything into PMM and V4S). It will also help define how to leverage main features such as volunteer search.
 
-The data lives in both products. 
-This solution is aimed at cleanly syncing the data across the two product
-Data entry is minimized (eg don’t need to enter everything twice once in PMM, once in V4S) Define how to leverage main features (eg volunteer search)
+**Suggested Steps**
+* For the 1 to 1 volunteer to client scenario, link Volunteer Hour to Service Delivery
+* Create lookup fields for Service Delivery on Volunteer Hours and Volunteer Hours on Service Delivery
+* Create lookup field for Volunteer Jobs on Services
+* Create Flow for Service Delivery to look for existing Volunteer Hours. If it does not exist, create new Volunteer Hours.
 
-
-1 to 1 volunteer to client scenario, link Volunteer Hour to Service Delivery
-Create lookup fields for Service Delivery on Volunteer Hours and Volunteer Hours on Service Delivery
-Create lookup field for Volunteer Jobs on Services
-Create Flow for Service Delivery to look for existing Volunteer Hours to link if does not exist create new Volunteer Hours
-
-Questions/considerations:
+**Questions/considerations:**
 Would there be multiple volunteer jobs for each service?
 
 
