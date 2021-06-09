@@ -32,7 +32,7 @@
 * No innovation
 
 
-## PMM Only Solution:
+# PMM Only Solution:
 * Limited number of volunteers (mass engagement may not want to use PMM)	
 * Volunteers doing programmatic work
 * Connect Volunteer to a specific service delivery
@@ -82,7 +82,7 @@ Brain/Spine Org: P2P Support Group , Weekly Group, Moderators Meet / FB Sharing
   * Migrate Historical Data
 
 
-## What about a Hybrid Model?
+# What about a Hybrid Model?
 The goal of a hybrid model solution is to allow data to live in both products. This solution is aimed at cleanly syncing the data across the two products. Data entry can be minimized (e.g. don't need to enter everything into PMM and V4S). It will also help define how to leverage main features such as volunteer search.
 
 **Suggested Steps**
